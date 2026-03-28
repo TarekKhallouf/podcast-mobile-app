@@ -1,3 +1,4 @@
+import { HomeProfileHeaderButton } from "@/components/home-profile-header-button";
 import { Stack } from "expo-router";
 
 export default function HomeStackLayout() {
@@ -8,6 +9,7 @@ export default function HomeStackLayout() {
         options={{
           title: "Home",
           headerLargeTitle: true,
+          headerRight: () => <HomeProfileHeaderButton />,
         }}
       />
     </Stack>

@@ -22,7 +22,14 @@ function RootStack() {
       </Stack.Protected>
       <Stack.Protected guard={isSignedIn}>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="index" />
+        <Stack.Screen name="index" options={{ headerShown: false }} />
+        <Stack.Screen
+          name="profile"
+          options={{
+            presentation: "modal",
+            title: "Profile",
+          }}
+        />
       </Stack.Protected>
     </Stack>
   );
