@@ -27,7 +27,7 @@ const fetchIndex = async (path: string, options: RequestInit = {}) => {
     ...options,
     method: options.method || "get",
     headers: {
-      "User-Agent": "notJustPodcast/1.0",
+      "User-Agent": "podcasty/1.0",
       "X-Auth-Date": "" + time,
       "X-Auth-Key": apiKey,
       Authorization: authHash,
